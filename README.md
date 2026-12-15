@@ -2,14 +2,14 @@
 
   <!-- Custom Hero Banner -->
   <a href="https://github.com/saai-codes">
-    <img src="assets/profile-banner.svg" alt="Saai Marale Banner - BUILD. INNOVATE. ENGINEER." width="100%" />
+    <img src="https://raw.githubusercontent.com/saai-codes/saai-codes/main/assets/profile-banner.svg" alt="Saai Marale Banner - BUILD. INNOVATE. ENGINEER." width="100%" />
   </a>
 
   <br />
 
   <!-- Status & Quick Badges -->
   <p align="center">
-    <a href="https://portfolio-2-0-pi-one.vercel.app">
+    <a href="https://saaimarale.vercel.app/">
       <img src="https://img.shields.io/badge/Portfolio-Live_3D_Showcase-1d4ed8?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Portfolio" />
     </a>
     <a href="https://github.com/saai-codes?tab=repositories">
@@ -35,10 +35,19 @@ const developer: DeveloperProfile = {
   name: "Saai Marale",
   handle: "@saai-codes",
   tagline: "BUILD. INNOVATE. ENGINEER.",
-  discipline: ["Creative 3D Frontend", "Full-Stack Web Engineering", "Systems & Desktop Software"],
-  currentFocus: "Engineering high-performance 3D interfaces with Three.js/React & robust automated systems",
+  discipline: [
+    "Creative 3D Frontend",
+    "Full-Stack Web Engineering",
+    "Systems & Desktop Software",
+  ],
+  currentFocus:
+    "Engineering high-performance 3D interfaces with Three.js/React & robust automated systems",
   verifiedDeployments: 5,
-  openTo: ["Full-Stack Engineering Roles", "Creative 3D Development", "Open Source Collaborations"]
+  openTo: [
+    "Full-Stack Engineering Roles",
+    "Creative 3D Development",
+    "Open Source Collaborations",
+  ],
 };
 ```
 
@@ -51,6 +60,7 @@ I am a software engineer focused on building performant, visually engaging web a
 Technologies verified from public engineering repositories:
 
 #### Frontend &amp; Interactive 3D
+
 <p align="left">
   <img src="https://img.shields.io/badge/React_18-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
   <img src="https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=threedotjs&logoColor=white" alt="Three.js" />
@@ -63,6 +73,7 @@ Technologies verified from public engineering repositories:
 </p>
 
 #### Systems &amp; Application Logic
+
 <p align="left">
   <img src="https://img.shields.io/badge/Python_3-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
@@ -71,6 +82,7 @@ Technologies verified from public engineering repositories:
 </p>
 
 #### Tooling &amp; Infrastructure
+
 <p align="left">
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
@@ -82,12 +94,12 @@ Technologies verified from public engineering repositories:
 
 ### &gt; 03. Featured Real Projects
 
-| Project | Description | Stack | Verification &amp; Access |
-| :--- | :--- | :--- | :--- |
-| **Interactive 3D Portfolio** | Immersive 3D portfolio featuring React Three Fiber canvas physics, camera animations with GSAP, interactive shaders, and TypeScript architecture. | `React 18` &bull; `Three.js` &bull; `GSAP` &bull; `TypeScript` &bull; `Vite` | [📦 Repository](https://github.com/saai-codes/Portfolio_1.0) <br /> [🌐 Live Demo](https://portfolio-2-0-pi-one.vercel.app) |
-| **NeuraFlow AI Platform** | Modern SaaS intelligence platform interface with dark glassmorphic styling, responsive layout, and precision micro-interactions. | `JavaScript` &bull; `Modern CSS3` &bull; `HTML5` &bull; `Vercel` | [📦 Repository](https://github.com/saai-codes/Saas-website) <br /> [🌐 Live Demo](https://saas-website-weld.vercel.app) |
-| **NEXUS Luxury E-Commerce** | High-performance responsive storefront with branded loading sequences, interactive catalog filtering, and cart state management. | `JavaScript (ES6+)` &bull; `CSS Grid/Flexbox` &bull; `Vercel` | [📦 Repository](https://github.com/saai-codes/e-commerce-2.0) <br /> [🌐 Live Demo](https://e-commerce-2-0-theta.vercel.app) |
-| **EduPro Student Management** | Desktop management system with Tkinter GUI, dynamic Excel workbook synchronization via OpenPyXL, and student record automation. | `Python 3` &bull; `Tkinter` &bull; `OpenPyXL` &bull; `Excel` | [📦 Repository](https://github.com/saai-codes/student-management-system) <br /> [🌐 Web Showcase](https://wpd-project2.vercel.app) |
+| Project                      | Description                                                                                                                                       | Stack                                                                        | Verification &amp; Access                                                                                                         |
+| :--------------------------- | :------------------------------------------------------------------------------------------------------------------------------------------------ | :--------------------------------------------------------------------------- | :-------------------------------------------------------------------------------------------------------------------------------- |
+| **Interactive 3D Portfolio** | Immersive 3D portfolio featuring React Three Fiber canvas physics, camera animations with GSAP, interactive shaders, and TypeScript architecture. | `React 18` &bull; `Three.js` &bull; `GSAP` &bull; `TypeScript` &bull; `Vite` | [📦 Repository](https://github.com/saai-codes/Portfolio_1.0) <br /> [🌐 Live Demo](https://portfolio-2-0-pi-one.vercel.app)       |
+| **Saai Web Studio** | Professional web design and development studio creating fast, modern, responsive websites for businesses across multiple industries. | `Web Design` &bull; `Responsive Websites` &bull; `Vercel` | [🌐 Live Demo](https://saai-web-studio.vercel.app/) |
+| **JS Motors** | Premium pre-owned car dealership showcasing inspected vehicles, transparent documentation, and financing guidance in Pimpri-Chinchwad, Pune. | `Automotive Showroom` &bull; `Pre-Owned Cars` &bull; `Vercel` | [🌐 Live Demo](https://js-motors-demo.vercel.app/) |
+| **Mausam Drishti** | Real-time global weather dashboard with hourly forecasts, a 7-day outlook, interactive charts, and atmospheric insights. | `Weather Dashboard` &bull; `Forecast Charts` &bull; `Vercel` | [🌐 Live Demo](https://mausamdrishti.vercel.app/) |
 
 ---
 
@@ -111,12 +123,12 @@ Technologies verified from public engineering repositories:
 
 <div align="center">
 
-| Metric | Verified Value | Scope / Highlights |
-| :---: | :---: | :--- |
-| **Public Repositories** | **24 Repositories** | Web Apps, 3D Graphics, Desktop Software, C/C++ Systems |
-| **Live Deployments** | **5 Active Apps** | Deployed on Vercel with verified 200 OK uptime |
-| **Core Architecture** | **Full-Stack &amp; Systems** | React, Three.js, TypeScript, Python, C++, C |
-| **Primary Domain** | **Creative &amp; Technical** | High-fidelity interactive UI + algorithmic desktop logic |
+|         Metric          |        Verified Value        | Scope / Highlights                                       |
+| :---------------------: | :--------------------------: | :------------------------------------------------------- |
+| **Public Repositories** |     **24 Repositories**      | Web Apps, 3D Graphics, Desktop Software, C/C++ Systems   |
+|  **Live Deployments**   |      **5 Active Apps**       | Deployed on Vercel with verified 200 OK uptime           |
+|  **Core Architecture**  | **Full-Stack &amp; Systems** | React, Three.js, TypeScript, Python, C++, C              |
+|   **Primary Domain**    | **Creative &amp; Technical** | High-fidelity interactive UI + algorithmic desktop logic |
 
 <br />
 
@@ -157,6 +169,6 @@ Technologies verified from public engineering repositories:
     <code>BUILD. INNOVATE. ENGINEER.</code>
   </p>
 
-  <sub>&copy; 2026 Saai Marale (@saai-codes). All projects and code assets verified.</sub>
+<sub>&copy; 2026 Saai Marale (@saai-codes). All projects and code assets verified.</sub>
 
 </div>
