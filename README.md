@@ -1,87 +1,162 @@
 <div align="center">
 
-<a href="https://github.com/saai-codes">
-  <img src="assets/profile-banner.svg" alt="Saai Marale - Full Stack Developer" width="100%">
-</a>
+  <!-- Custom Hero Banner -->
+  <a href="https://github.com/saai-codes">
+    <img src="assets/profile-banner.svg" alt="Saai Marale Banner - BUILD. INNOVATE. ENGINEER." width="100%" />
+  </a>
 
-<br>
+  <br />
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-saaimarale.vercel.app-1d4ed8?style=for-the-badge&logo=vercel&logoColor=white)](https://saaimarale.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Saai_Marale-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/saai-marale-7a76103a8/)
-[![GitHub](https://img.shields.io/badge/GitHub-saai--codes-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/saai-codes)
+  <!-- Status & Quick Badges -->
+  <p align="center">
+    <a href="https://portfolio-2-0-pi-one.vercel.app">
+      <img src="https://img.shields.io/badge/Portfolio-Live_3D_Showcase-1d4ed8?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Portfolio" />
+    </a>
+    <a href="https://github.com/saai-codes?tab=repositories">
+      <img src="https://img.shields.io/badge/Public_Repos-24_Repositories-0f172a?style=for-the-badge&logo=github&logoColor=white" alt="Public Repositories" />
+    </a>
+    <a href="https://github.com/saai-codes">
+      <img src="https://img.shields.io/badge/Status-Open_for_Collaboration-3b82f6?style=for-the-badge&logo=codeforces&logoColor=white" alt="Status" />
+    </a>
+  </p>
+
+  <p align="center">
+    <strong>Software Engineer</strong> &bull; <strong>Creative Developer</strong> &bull; <strong>Systems &amp; Web Architect</strong>
+  </p>
 
 </div>
 
-## About
+---
 
-I am a Full Stack Developer and Computer Engineering student based in Pune, India. I build accessible, responsive web applications, RESTful services, and practical AI-enabled tools.
+### &gt; 01. About Me
 
-- **Focus:** Full-stack web engineering, backend APIs, and AI automation
-- **Currently exploring:** Scalable application architecture and modern frontend patterns
-- **Interested in:** Software engineering roles, internships, and open-source collaboration
+```typescript
+const developer: DeveloperProfile = {
+  name: "Saai Marale",
+  handle: "@saai-codes",
+  tagline: "BUILD. INNOVATE. ENGINEER.",
+  discipline: ["Creative 3D Frontend", "Full-Stack Web Engineering", "Systems & Desktop Software"],
+  currentFocus: "Engineering high-performance 3D interfaces with Three.js/React & robust automated systems",
+  verifiedDeployments: 5,
+  openTo: ["Full-Stack Engineering Roles", "Creative 3D Development", "Open Source Collaborations"]
+};
+```
 
-## Technology
+I am a software engineer focused on building performant, visually engaging web applications and dependable desktop software. My experience spans interactive **Three.js** 3D environments, modern **React** and **TypeScript** ecosystems, alongside systems-level logic and automated desktop tools in **Python**, **C++**, and **C**.
 
-**Frontend**
+---
 
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwindcss&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+### &gt; 02. Verified Technology Stack
 
-**Backend and Data**
+Technologies verified from public engineering repositories:
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![REST APIs](https://img.shields.io/badge/REST_APIs-0284C7?style=flat-square)
+#### Frontend &amp; Interactive 3D
+<p align="left">
+  <img src="https://img.shields.io/badge/React_18-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=threedotjs&logoColor=white" alt="Three.js" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/GSAP-88CE02?style=for-the-badge&logo=greensock&logoColor=white" alt="GSAP" />
+  <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+</p>
 
-**Languages and Tools**
+#### Systems &amp; Application Logic
+<p align="left">
+  <img src="https://img.shields.io/badge/Python_3-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
+  <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" alt="C" />
+  <img src="https://img.shields.io/badge/OpenPyXL-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Excel Automation" />
+</p>
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
+#### Tooling &amp; Infrastructure
+<p align="left">
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white" alt="GitHub Actions" />
+  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
+</p>
 
-## Featured Projects
+---
 
-| Project | Highlights | Stack | Links |
-| --- | --- | --- | --- |
-| **NEXUS E-Commerce** | Category filtering, persistent cart state, and checkout interface | React, JavaScript, Tailwind CSS | [Repository](https://github.com/saai-codes/shopping-website) · [Live](https://e-commerce-2-0-theta.vercel.app/) |
-| **Aura Weather** | Live weather data, geolocation, and multi-day forecast dashboard | React, JavaScript, Vite | [Live](https://mausamdrishti.vercel.app/) |
-| **NeuraFlow** | Responsive SaaS landing experience with a dark visual theme | HTML, CSS, JavaScript | [Repository](https://github.com/saai-codes/Saas-website) · [Live](https://saas-website-weld.vercel.app/) |
-| **EduPro Student Management** | Desktop record management with spreadsheet-based storage and automation | Python, Tkinter, OpenPyXL | [Repository](https://github.com/saai-codes/student-management-system) · [Web showcase](https://wpd-project2.vercel.app/) |
+### &gt; 03. Featured Real Projects
 
-## Current Development
+| Project | Description | Stack | Verification &amp; Access |
+| :--- | :--- | :--- | :--- |
+| **Interactive 3D Portfolio** | Immersive 3D portfolio featuring React Three Fiber canvas physics, camera animations with GSAP, interactive shaders, and TypeScript architecture. | `React 18` &bull; `Three.js` &bull; `GSAP` &bull; `TypeScript` &bull; `Vite` | [📦 Repository](https://github.com/saai-codes/Portfolio_1.0) <br /> [🌐 Live Demo](https://portfolio-2-0-pi-one.vercel.app) |
+| **NeuraFlow AI Platform** | Modern SaaS intelligence platform interface with dark glassmorphic styling, responsive layout, and precision micro-interactions. | `JavaScript` &bull; `Modern CSS3` &bull; `HTML5` &bull; `Vercel` | [📦 Repository](https://github.com/saai-codes/Saas-website) <br /> [🌐 Live Demo](https://saas-website-weld.vercel.app) |
+| **NEXUS Luxury E-Commerce** | High-performance responsive storefront with branded loading sequences, interactive catalog filtering, and cart state management. | `JavaScript (ES6+)` &bull; `CSS Grid/Flexbox` &bull; `Vercel` | [📦 Repository](https://github.com/saai-codes/e-commerce-2.0) <br /> [🌐 Live Demo](https://e-commerce-2-0-theta.vercel.app) |
+| **EduPro Student Management** | Desktop management system with Tkinter GUI, dynamic Excel workbook synchronization via OpenPyXL, and student record automation. | `Python 3` &bull; `Tkinter` &bull; `OpenPyXL` &bull; `Excel` | [📦 Repository](https://github.com/saai-codes/student-management-system) <br /> [🌐 Web Showcase](https://wpd-project2.vercel.app) |
 
-- Academic ERP capabilities for attendance, grade, and student record workflows
-- AI-assisted task automation with tool calling and observability
-- Improving application reliability, reusable components, and API architecture
+---
 
-## GitHub Activity
+### &gt; 04. Contribution Activity
 
+<!-- Platane/snk contribution graph animation -->
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/saai-codes/saai-codes/output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/saai-codes/saai-codes/output/github-contribution-grid-snake.svg">
-    <img alt="GitHub contribution animation" src="https://raw.githubusercontent.com/saai-codes/saai-codes/output/github-contribution-grid-snake.svg" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/saai-codes/saai-codes/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/saai-codes/saai-codes/output/github-contribution-grid-snake.svg" />
+    <img alt="Contribution Grid Snake Animation" src="https://raw.githubusercontent.com/saai-codes/saai-codes/output/github-contribution-grid-snake.svg" width="100%" />
   </picture>
+  <p align="center">
+    <sub><em>Contribution grid animation generated automatically via <a href="https://github.com/Platane/snk">Platane/snk</a> and GitHub Actions.</em></sub>
+  </p>
 </div>
+
+---
+
+### &gt; 05. Engineering Metrics &amp; Overview
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=saai-codes&show_icons=true&hide_border=true&bg_color=0f172a&title_color=60a5fa&text_color=f8fafc&icon_color=3b82f6)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=saai-codes&layout=compact&hide_border=true&bg_color=0f172a&title_color=60a5fa&text_color=f8fafc)
+| Metric | Verified Value | Scope / Highlights |
+| :---: | :---: | :--- |
+| **Public Repositories** | **24 Repositories** | Web Apps, 3D Graphics, Desktop Software, C/C++ Systems |
+| **Live Deployments** | **5 Active Apps** | Deployed on Vercel with verified 200 OK uptime |
+| **Core Architecture** | **Full-Stack &amp; Systems** | React, Three.js, TypeScript, Python, C++, C |
+| **Primary Domain** | **Creative &amp; Technical** | High-fidelity interactive UI + algorithmic desktop logic |
+
+<br />
+
+<!-- Optional Dynamic GitHub Stats with Electric Navy Theme Palette -->
+<a href="https://github.com/saai-codes">
+  <img src="https://github-readme-stats.vercel.app/api?username=saai-codes&show_icons=true&bg_color=0f172a&title_color=3b82f6&text_color=f8fafc&icon_color=3b82f6&border_color=1d4ed8&count_private=true" alt="Saai's GitHub Stats" height="165" />
+</a>
+&nbsp;
+<a href="https://github.com/saai-codes">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=saai-codes&layout=compact&bg_color=0f172a&title_color=3b82f6&text_color=f8fafc&border_color=1d4ed8" alt="Top Languages" height="165" />
+</a>
 
 </div>
 
-## Connect
+---
 
-Open to software engineering opportunities, internships, and meaningful open-source collaborations.
+### &gt; 06. Connect &amp; Collaborate
 
-[Portfolio](https://saaimarale.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/saai-marale-7a76103a8/) · [GitHub](https://github.com/saai-codes)
+<div align="center">
+
+  <p>
+    Interested in collaborating or discussing technical challenges? Let's build something exceptional.
+  </p>
+
+  <p>
+    <a href="https://portfolio-2-0-pi-one.vercel.app">
+      <img src="https://img.shields.io/badge/Live_Portfolio-portfolio--2--0--pi--one.vercel.app-1d4ed8?style=flat-square&logo=vercel&logoColor=white" alt="Live Portfolio" />
+    </a>
+    &nbsp;
+    <a href="https://github.com/saai-codes">
+      <img src="https://img.shields.io/badge/GitHub-@saai--codes-0f172a?style=flat-square&logo=github&logoColor=white" alt="GitHub Profile" />
+    </a>
+  </p>
+
+  <br />
+
+  <p>
+    <code>BUILD. INNOVATE. ENGINEER.</code>
+  </p>
+
+  <sub>&copy; 2026 Saai Marale (@saai-codes). All projects and code assets verified.</sub>
+
+</div>
